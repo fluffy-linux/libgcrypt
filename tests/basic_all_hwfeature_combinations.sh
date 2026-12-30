@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 # Run basic tests with all HW feature combinations
 # Copyright 2017 Jussi Kivilinna <jussi.kivilinna@iki.fi>
 #

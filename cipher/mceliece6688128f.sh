@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # mceliece6688128f.sh - Classic McEliece libmceliece->libgcrypt converter
 

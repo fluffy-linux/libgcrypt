@@ -1,4 +1,4 @@
-#! /bin/sh
+#!/sw/bash/bin/sh
 
 #
 # gen-note-integrity.sh - Build tool to generate hmac hash section

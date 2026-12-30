@@ -1,4 +1,4 @@
-#! /usr/bin/awk -f
+#!/sw/gawk/bin/awk -f
 # pkcstv2c.awk - Convert pkcs1 test vectors into a C table.
 # Copyright 2011 Free Software Foundation, Inc.
 #

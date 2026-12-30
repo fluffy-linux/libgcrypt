@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # db2any - Docbook to html/ps/info rendering
 #
 #	Copyright (C) 2000, 2001 Free Software Foundation, Inc
